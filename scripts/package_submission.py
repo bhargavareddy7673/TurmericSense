@@ -22,13 +22,19 @@ EXCLUDE_DIRS = {
     ".claude",
     ".pytest_cache",
     ".idea",
-    ".vscode"
+    ".vscode",
+    "TurmericSense_College_Submission",
+    "124AD0025_BHARGAVA_REDDY_KANDUKURI_TurmericSense",
+    "Program_Files"
 }
 
 EXCLUDE_EXTS = {
     ".pyc",
     ".pyo",
     ".pyd",
+    ".zip",
+    ".tar",
+    ".gz",
     ".DS_Store"
 }
 

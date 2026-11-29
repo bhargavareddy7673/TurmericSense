@@ -410,7 +410,7 @@ def build_project_report(output_paths):
         sig_data = [
             [
                 Paragraph("<b>Submitted by Student Researcher:</b><br/><br/><b>BHARGAVA REDDY KANDUKURI</b><br/>Roll No: 124AD0025<br/>Branch: Artificial Intelligence & Data Science (AI & DS)<br/>B.Tech Capstone Project<br/>___________________________", cs["cell"]),
-                Paragraph("<b>Faculty Project Evaluator:</b><br/><br/>Department of Artificial Intelligence & Data Science<br/>Industry 4.0 Evaluation Committee<br/><br/>___________________________", cs["cell"])
+                Paragraph("<b>Faculty Project Evaluator:</b><br/><br/>Department of Artificial Intelligence & Data Science, IIITDM Kurnool<br/>Industry 4.0 Evaluation Committee<br/><br/>___________________________", cs["cell"])
             ]
         ]
         t_sig = Table(sig_data, colWidths=[270, 270])
@@ -555,7 +555,7 @@ def build_project_links_pdf(output_paths):
 
         # Sign-off line
         story.append(HRFlowable(width="100%", thickness=0.5, color=cs["muted"], spaceAfter=6))
-        story.append(Paragraph("<b>Student Researcher:</b> BHARGAVA REDDY KANDUKURI (124AD0025) &nbsp;|&nbsp; <b>Branch:</b> AI &amp; DS &nbsp;|&nbsp; <b>Evaluation Committee:</b> Department of AI &amp; DS", cs["cell"]))
+        story.append(Paragraph("<b>Student Researcher:</b> BHARGAVA REDDY KANDUKURI (124AD0025) &nbsp;|&nbsp; <b>Branch:</b> AI &amp; DS &nbsp;|&nbsp; <b>Evaluation Committee:</b> Department of AI &amp; DS, IIITDM Kurnool", cs["cell"]))
 
         doc.build(story)
         print(f"Generated {pdf_path} ({os.path.getsize(pdf_path)} bytes)")

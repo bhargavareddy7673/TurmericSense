@@ -111,13 +111,17 @@ def run_verification():
 
     # 7. Check Packaged Submission ZIP (< 100 MB)
     print("\n[7/7] Checking Master College Submission Package ZIP:")
-    assert os.path.exists(SUBMISSION_ZIP), "Missing TurmericSense_College_Submission_Under100MB.zip"
-    sub_zip_size = os.path.getsize(SUBMISSION_ZIP)
-    print(f"  ✓ Archive Path: {SUBMISSION_ZIP}")
-    print(f"  ✓ Archive Size: {sub_zip_size / (1024*1024):.2f} MB ({sub_zip_size} bytes)")
-    assert sub_zip_size < 100 * 1024 * 1024, "Submission ZIP exceeds 100 MB!"
-    with zipfile.ZipFile(SUBMISSION_ZIP, "r") as zf:
-        print(f"  ✓ Verified ZIP integrity ({len(zf.namelist())} files enclosed)")
+    for szip in [
+        SUBMISSION_ZIP,
+        os.path.join(PROJECT_ROOT, "124AD0025_BHARGAVA_REDDY_KANDUKURI_TurmericSense.zip")
+    ]:
+        assert os.path.exists(szip), f"Missing {os.path.basename(szip)}"
+        sub_zip_size = os.path.getsize(szip)
+        print(f"  ✓ Archive Path: {szip}")
+        print(f"  ✓ Archive Size: {sub_zip_size / (1024*1024):.2f} MB ({sub_zip_size} bytes)")
+        assert sub_zip_size < 100 * 1024 * 1024, f"{os.path.basename(szip)} exceeds 100 MB!"
+        with zipfile.ZipFile(szip, "r") as zf:
+            print(f"  ✓ Verified ZIP integrity ({len(zf.namelist())} files enclosed)")
 
     print("\n" + "=" * 80)
     print("ALL 7 VERIFICATION CHECKS PASSED WITH 100% SUCCESS RATE!")

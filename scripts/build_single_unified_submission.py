@@ -39,18 +39,17 @@ EXCLUDE_DIRS = {
     ".idea",
     ".vscode",
     "TurmericSense_College_Submission",
-    "124AD0025_BHARGAVA_REDDY_KANDUKURI_TurmericSense"
+    "TurmericSense_College_Submission 2",
+    "124AD0025_BHARGAVA_REDDY_KANDUKURI_TurmericSense",
+    "Program_Files",
+    "TurmericSense"
 }
 
 EXCLUDE_FILES = {
-    "TurmericSense_Industry4.0_Final_Submission.zip",
-    "TurmericSense_College_Submission_Under100MB.zip",
-    "TurmericSense_Final_Submission_124AD0025.zip",
-    "124AD0025_BHARGAVA_REDDY_KANDUKURI_TurmericSense.zip",
     ".DS_Store"
 }
 
-EXCLUDE_EXTS = {".pyc", ".pyo", ".pyd"}
+EXCLUDE_EXTS = {".pyc", ".pyo", ".pyd", ".zip", ".tar", ".gz", ".tgz"}
 
 def build_unified_package():
     print("=" * 80)

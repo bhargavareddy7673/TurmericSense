@@ -26,21 +26,27 @@ EXCLUDE_DIRS = {
     ".pytest_cache",
     ".idea",
     ".vscode",
-    "dataset",                     # Excluded: ~248 MB raw images
-    "models",                      # Excluded: ~28 MB heavy model weights
-    "TurmericSense_College_Submission" # Do not recurse into submission output folder
+    "dataset",                     # Excluded from lightweight source: ~248 MB raw images
+    "models",                      # Excluded from lightweight source: ~28 MB heavy model weights
+    "TurmericSense_College_Submission",
+    "TurmericSense_College_Submission 2",
+    "124AD0025_BHARGAVA_REDDY_KANDUKURI_TurmericSense",
+    "Program_Files",
+    "TurmericSense"
 }
 
 EXCLUDE_FILES = {
-    "TurmericSense_Industry4.0_Final_Submission.zip",
-    "TurmericSense_College_Submission_Under100MB.zip",
     ".DS_Store"
 }
 
 EXCLUDE_EXTS = {
     ".pyc",
     ".pyo",
-    ".pyd"
+    ".pyd",
+    ".zip",
+    ".tar",
+    ".gz",
+    ".tgz"
 }
 
 README_MODELS_NOTICE = """================================================================================
@@ -58,14 +64,15 @@ WHERE TO OBTAIN THE COMPLETE ARCHIVE WITH DATASET & MODELS:
 The complete, uncompressed project archive is available at:
 Archive Name: TurmericSense_Industry4.0_Final_Submission.zip (276.09 MB)
 Google Drive Download Link: [INSERT_YOUR_GOOGLE_DRIVE_DOWNLOAD_LINK_HERE]
-GitHub Repository Link:     [INSERT_YOUR_GITHUB_REPOSITORY_LINK_IF_AVAILABLE]
+GitHub Repository Link:     https://github.com/bhargavareddy7673/TurmericSense
+Live Streamlit Application: https://turmericsense.streamlit.app/
 
 HOW TO RUN THIS CODEBASE:
 1. Extract this ZIP archive into a workspace folder:
    cd TurmericSense_Source_Code
 2. Create and activate a Python 3.10/3.11 virtual environment:
    python3 -m venv .venv
-   source .venv/bin/activate  # (or .venv\\Scripts\\activate on Windows)
+   source .venv/bin/activate  # (or .venv\Scripts\activate on Windows)
 3. Install required dependencies:
    pip install -r requirements.txt
 4. Execute the automated unit tests:
@@ -80,6 +87,7 @@ HOW TO RUN THIS CODEBASE:
 Student Researcher: BHARGAVA REDDY KANDUKURI
 Roll Number: 124AD0025
 Branch: Artificial Intelligence & Data Science (AI & DS)
+Institution: Indian Institute of Information Technology, Design and Manufacturing (IIITDM), Kurnool
 Course: Industry 4.0 Capstone Major Project
 Department: Department of Artificial Intelligence & Data Science
 ================================================================================
