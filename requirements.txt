@@ -1,0 +1,16 @@
+# Core Deep Learning & Computation (Optimized for Streamlit Cloud Linux & Local Host)
+tensorflow-cpu>=2.16.0; sys_platform == 'linux'
+tensorflow>=2.16.0; sys_platform != 'linux'
+numpy<2.0.0
+scikit-learn>=1.4.0
+pandas>=2.2.0
+
+# Image Processing & Visualization
+pillow>=10.0.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.20.0
+
+# Web Dashboard & Reporting
+streamlit>=1.35.0
+reportlab>=4.1.0

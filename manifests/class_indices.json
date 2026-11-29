@@ -1,0 +1,43 @@
+{
+  "class_to_idx": {
+    "Dry Leaf": 0,
+    "Healthy Leaf": 1,
+    "Leaf Blotch": 2,
+    "Rhizome Disease Root": 3,
+    "Rhizome Healthy Root": 4
+  },
+  "idx_to_class": {
+    "0": "Dry Leaf",
+    "1": "Healthy Leaf",
+    "2": "Leaf Blotch",
+    "3": "Rhizome Disease Root",
+    "4": "Rhizome Healthy Root"
+  },
+  "class_metadata": {
+    "Dry Leaf": {
+      "index": 0,
+      "category": "Leaf",
+      "is_diseased": true
+    },
+    "Healthy Leaf": {
+      "index": 1,
+      "category": "Leaf",
+      "is_diseased": false
+    },
+    "Leaf Blotch": {
+      "index": 2,
+      "category": "Leaf",
+      "is_diseased": true
+    },
+    "Rhizome Disease Root": {
+      "index": 3,
+      "category": "Rhizome",
+      "is_diseased": true
+    },
+    "Rhizome Healthy Root": {
+      "index": 4,
+      "category": "Rhizome",
+      "is_diseased": false
+    }
+  }
+}
