@@ -300,9 +300,11 @@ def build_project_report(output_paths):
             cs["body"]
         ))
         
-        screenshot_path = os.path.join(PROJECT_ROOT, "screenshots", "dashboard_home.png")
+        screenshot_path = os.path.join(PROJECT_ROOT, "screenshots", "live_streamlit_deployment.png")
+        if not os.path.exists(screenshot_path):
+            screenshot_path = os.path.join(PROJECT_ROOT, "screenshots", "dashboard_home.png")
         if os.path.exists(screenshot_path):
-            story.append(Paragraph("Figure 2: Verified Live Streamlit Dashboard Capture (Home Overview, Metrics & Zonal Twin)", cs["h2"]))
+            story.append(Paragraph("Figure 2: Verified Live Cloud Deployment Capture (https://turmericsense.streamlit.app — AI Disease Vision & Foliage Triage)", cs["h2"]))
             story.append(RLImage(screenshot_path, width=540, height=265))
             story.append(Spacer(1, 8))
 

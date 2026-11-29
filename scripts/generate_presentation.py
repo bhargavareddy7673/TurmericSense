@@ -793,9 +793,11 @@ def create_deck():
     s15 = prs.slides.add_slide(blank_layout)
     add_header(s15, "14. Verified Live Application: Streamlit Full-Stack Dashboard")
 
-    ss_path = os.path.join(PROJECT_ROOT, "screenshots", "dashboard_home.png")
+    ss_path = os.path.join(PROJECT_ROOT, "screenshots", "live_streamlit_deployment.png")
+    if not os.path.exists(ss_path):
+        ss_path = os.path.join(PROJECT_ROOT, "screenshots", "dashboard_home.png")
     if os.path.exists(ss_path):
-        add_card(s15, Inches(0.8), Inches(1.4), Inches(8.0), Inches(5.5), "Live Dashboard Capture (HTTP 200 on Port 8501)", DARK_GREEN)
+        add_card(s15, Inches(0.8), Inches(1.4), Inches(8.0), Inches(5.5), "Live Streamlit Community Cloud (https://turmericsense.streamlit.app)", DARK_GREEN)
         s15.shapes.add_picture(ss_path, Inches(1.0), Inches(2.0), width=Inches(7.6), height=Inches(4.6))
 
     add_card(s15, Inches(9.0), Inches(1.4), Inches(3.533), Inches(5.5), "12 Production Modules", LEAF_GREEN)
