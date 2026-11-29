@@ -62,8 +62,8 @@ but EXCLUDES:
 
 WHERE TO OBTAIN THE COMPLETE ARCHIVE WITH DATASET & MODELS:
 The complete, uncompressed project archive is available at:
-Archive Name: TurmericSense_Industry4.0_Final_Submission.zip (276.09 MB)
-Google Drive Download Link: [INSERT_YOUR_GOOGLE_DRIVE_DOWNLOAD_LINK_HERE]
+Archive Name: TurmericSense_Industry4.0_Final_Submission.zip (276.66 MB)
+Google Drive Download Link: https://drive.google.com/file/d/1cSWuRHjLPBk_bx58o0-HF_QapF3Ec7kr/view?usp=sharing
 GitHub Repository Link:     https://github.com/bhargavareddy7673/TurmericSense
 Live Streamlit Application: https://turmericsense.streamlit.app/
 
@@ -104,13 +104,20 @@ def make_source_code_zip():
         file_count += 1
 
         # Also add placeholder models/README.md
-        models_readme = "# Models Directory\n\nDownload `best_mobilenetv2.keras` (27 MB) and `mobilenetv2_turmeric.tflite` (2.7 MB) from Google Drive and place them here.\nGoogle Drive Link: [INSERT_YOUR_GOOGLE_DRIVE_DOWNLOAD_LINK_HERE]\n"
+        models_readme = "# Models Directory\n\nDownload `best_mobilenetv2.keras` (27 MB) and `mobilenetv2_turmeric.tflite` (2.7 MB) from Google Drive and place them here.\nGoogle Drive Link: https://drive.google.com/file/d/1cSWuRHjLPBk_bx58o0-HF_QapF3Ec7kr/view?usp=sharing\n"
         zf.writestr("TurmericSense/models/README.md", models_readme)
         file_count += 1
 
         for root, dirs, files in os.walk(PROJECT_ROOT):
             # Prune excluded directories
-            dirs[:] = [d for d in dirs if d not in EXCLUDE_DIRS and not d.startswith('.')]
+            dirs[:] = [
+                d for d in dirs
+                if d not in EXCLUDE_DIRS
+                and not d.startswith('.')
+                and not d.startswith('124AD0025')
+                and not d.startswith('TurmericSense')
+                and not d.startswith('Program_Files')
+            ]
 
             for file in files:
                 if file in EXCLUDE_FILES or any(file.endswith(ext) for ext in EXCLUDE_EXTS):

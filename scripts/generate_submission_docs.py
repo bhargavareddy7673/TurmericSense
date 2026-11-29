@@ -338,23 +338,23 @@ def build_project_report(output_paths):
             ],
             [
                 Paragraph("<b>Live Streamlit Web Application</b>", cs["cell_bold"]),
-                Paragraph("<b>Public Deployment URL:</b><br/><code>https://turmericsense.streamlit.app</code><br/><i>(Live cloud dashboard accessible on any browser without login)</i>", cs["link_box"]),
+                Paragraph('<b>Public Deployment URL:</b><br/><a href="https://turmericsense.streamlit.app/" color="#1a237e"><u>https://turmericsense.streamlit.app/</u></a><br/><i>(Live cloud dashboard accessible on any browser without login)</i>', cs["link_box"]),
                 Paragraph("<b>Online Cloud Host</b><br/>Streamlit Community Cloud", cs["cell"])
             ],
             [
                 Paragraph("<b>GitHub Project Repository</b>", cs["cell_bold"]),
-                Paragraph("<b>Repository URL:</b><br/><code>https://github.com/bhargavareddy7673/TurmericSense</code><br/><i>(Public repository containing complete code, tests, models, & configs)</i>", cs["link_box"]),
+                Paragraph('<b>Repository URL:</b><br/><a href="https://github.com/bhargavareddy7673/TurmericSense" color="#1a237e"><u>https://github.com/bhargavareddy7673/TurmericSense</u></a><br/><i>(Public repository containing complete code, tests, models, & configs)</i>', cs["link_box"]),
                 Paragraph("<b>36.1 MB pushed</b><br/>Branch: <code>main</code>", cs["cell"])
             ],
             [
                 Paragraph("<b>Complete Project Archive (Google Drive)</b>", cs["cell_bold"]),
-                Paragraph("<b>Download Link:</b><br/><code>[INSERT_YOUR_GOOGLE_DRIVE_DOWNLOAD_LINK_HERE]</code><br/><i>(Contains complete dataset, trained Keras models, SQLite database, tests, docs)</i>", cs["link_box"]),
-                Paragraph("<b>276.09 MB</b> (289,502,606 bytes)<br/><code>TurmericSense_Industry4.0_Final_Submission.zip</code>", cs["cell"])
+                Paragraph('<b>Google Drive Download Link:</b><br/><a href="https://drive.google.com/file/d/1cSWuRHjLPBk_bx58o0-HF_QapF3Ec7kr/view?usp=sharing" color="#1a237e"><u>https://drive.google.com/file/d/1cSWuRHjLPBk_bx58o0-HF_QapF3Ec7kr/view?usp=sharing</u></a><br/><i>(Complete 276.66 MB uncompressed project archive provided via Google Drive as permitted for files exceeding the 100 MB college limit)</i>', cs["link_box"]),
+                Paragraph("<b>276.66 MB</b> (290,098,618 bytes)<br/><code>TurmericSense_Industry4.0_Final_Submission.zip</code>", cs["cell"])
             ],
             [
                 Paragraph("<b>Lightweight College Portal ZIP</b>", cs["cell_bold"]),
                 Paragraph("<b>Portal Upload File:</b><br/>Contains complete Python source code, Streamlit UI, SQLite schema, automated test suite, manifests, and documentation.", cs["cell"]),
-                Paragraph("<b>3.28 MB</b> (Well below 100 MB limit)<br/><code>TurmericSense_College_Submission_Under100MB.zip</code>", cs["cell"])
+                Paragraph("<b>41.57 MB</b> (Well below 100 MB limit)<br/><code>124AD0025_BHARGAVA_REDDY_KANDUKURI_TurmericSense.zip</code>", cs["cell"])
             ]
         ]
         t_cloud = Table(cloud_info, colWidths=[130, 280, 130])
@@ -491,7 +491,7 @@ def build_project_links_pdf(output_paths):
                 Paragraph("<b>Live Public Web Dashboard (Streamlit Cloud)</b>", cs["cell_bold"]),
                 Paragraph(
                     "<b>Live Website URL:</b><br/>"
-                    "<code>https://turmericsense.streamlit.app</code><br/>"
+                    '<a href="https://turmericsense.streamlit.app/" color="#1a237e"><u>https://turmericsense.streamlit.app/</u></a><br/>'
                     "<i>(Direct access: no login, no installation required)</i>",
                     cs["link_box"]
                 ),
@@ -501,7 +501,7 @@ def build_project_links_pdf(output_paths):
                 Paragraph("<b>GitHub Project Repository</b>", cs["cell_bold"]),
                 Paragraph(
                     "<b>GitHub Repository URL:</b><br/>"
-                    "<code>https://github.com/bhargavareddy7673/TurmericSense</code><br/>"
+                    '<a href="https://github.com/bhargavareddy7673/TurmericSense" color="#1a237e"><u>https://github.com/bhargavareddy7673/TurmericSense</u></a><br/>'
                     "<i>(Public version-controlled repository)</i>",
                     cs["link_box"]
                 ),
@@ -511,8 +511,8 @@ def build_project_links_pdf(output_paths):
                 Paragraph("<b>Google Drive (Complete Archive)</b>", cs["cell_bold"]),
                 Paragraph(
                     "<b>Google Drive Download Link:</b><br/>"
-                    "<code>[INSERT_YOUR_GOOGLE_DRIVE_DOWNLOAD_LINK_HERE]</code><br/>"
-                    "<i>(Example: https://drive.google.com/file/d/YOUR_FILE_ID/view?usp=sharing)</i>",
+                    '<a href="https://drive.google.com/file/d/1cSWuRHjLPBk_bx58o0-HF_QapF3Ec7kr/view?usp=sharing" color="#1a237e"><u>https://drive.google.com/file/d/1cSWuRHjLPBk_bx58o0-HF_QapF3Ec7kr/view?usp=sharing</u></a><br/>'
+                    "<i>(Complete 276.66 MB project archive provided via Google Drive as permitted for files exceeding the 100 MB college limit)</i>",
                     cs["link_box"]
                 ),
                 Paragraph("Full 276 MB project: 1,062 dataset images, full Keras weights, TFLite, SQLite DB, reports.", cs["cell"])

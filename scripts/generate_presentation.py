@@ -948,27 +948,47 @@ def create_deck():
 
     r_items = [
         ("Live Web Application (Streamlit Community Cloud):",
-         "Public Website URL: https://turmericsense.streamlit.app\n(Open directly in any browser from laptop or phone without logging in or installing software)."),
+         "https://turmericsense.streamlit.app/",
+         "Direct interactive cloud access from laptop or phone without logging in or installing software."),
         ("GitHub Project Repository Link:",
-         "Repository URL: https://github.com/bhargavareddy7673/TurmericSense\n(Complete public version-controlled source tree, commit logs, issue tracker, and release tags)."),
+         "https://github.com/bhargavareddy7673/TurmericSense",
+         "Complete public version-controlled source tree, commit logs, issue tracker, and release tags."),
         ("Complete Project Archive (Google Drive Download Link):",
-         "[INSERT_YOUR_GOOGLE_DRIVE_DOWNLOAD_LINK_HERE]\n(Contains full dataset, models/best_mobilenetv2.keras, TFLite, SQLite database, tests, docs, and automated scripts)."),
+         "https://drive.google.com/file/d/1cSWuRHjLPBk_bx58o0-HF_QapF3Ec7kr/view?usp=sharing",
+         "Full 276.66 MB project archive provided via Google Drive as officially permitted for files exceeding 100 MB."),
         ("College Portal Lightweight Submission Package:",
-         "TurmericSense_College_Submission_Under100MB.zip (~3.3 MB) uploaded directly to the college portal, containing full source code, tests, report PDFs, architecture specs, and presentation slides.")
+         "124AD0025_BHARGAVA_REDDY_KANDUKURI_TurmericSense.zip",
+         "Self-contained master archive (41.57 MB, well below 100 MB limit) containing full source code, tests, report PDFs, architecture specs, and presentation slides.")
     ]
 
-    for i, (rt, rd) in enumerate(r_items):
+    for i, (title, link_or_name, desc) in enumerate(r_items):
         p = tfres.paragraphs[0] if i == 0 else tfres.add_paragraph()
-        p.space_after = Pt(10)
+        p.space_after = Pt(8)
+        
+        # Title Run
         r1 = p.add_run()
-        r1.text = rt + "\n"
+        r1.text = title + " "
         r1.font.bold = True
         r1.font.size = Pt(11)
-        r1.font.color.rgb = DARK_GREEN if i == 0 or i == 3 else ACCENT_BLUE
-        r2 = p.add_run()
-        r2.text = rd
-        r2.font.size = Pt(10)
-        r2.font.color.rgb = DARK_GRAY
+        r1.font.color.rgb = DARK_GREEN if i in (0, 3) else ACCENT_BLUE
+
+        # Link Run (Clickable if starts with http)
+        r_link = p.add_run()
+        r_link.text = link_or_name + "\n"
+        r_link.font.bold = True
+        r_link.font.size = Pt(10.5)
+        if link_or_name.startswith("http"):
+            r_link.hyperlink.address = link_or_name
+            r_link.font.underline = True
+            r_link.font.color.rgb = RGBColor(13, 71, 161)
+        else:
+            r_link.font.color.rgb = RGBColor(46, 125, 50)
+
+        # Description Run
+        r_desc = p.add_run()
+        r_desc.text = f"({desc})"
+        r_desc.font.size = Pt(9.5)
+        r_desc.font.color.rgb = DARK_GRAY
 
     # =========================================================================
     # SLIDE 19: Conclusion & Summary

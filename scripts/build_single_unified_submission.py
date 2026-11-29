@@ -88,7 +88,14 @@ def build_unified_package():
 
     # Copy program files: app.py, requirements.txt, .python-version, runtime.txt, README.md, src/, tests/, models/, manifests/, reports/, .streamlit/
     for root, dirs, files in os.walk(PROJECT_ROOT):
-        dirs[:] = [d for d in dirs if d not in EXCLUDE_DIRS and not d.startswith('.')]
+        dirs[:] = [
+            d for d in dirs
+            if d not in EXCLUDE_DIRS
+            and not d.startswith('.')
+            and not d.startswith('124AD0025')
+            and not d.startswith('TurmericSense')
+            and not d.startswith('Program_Files')
+        ]
         
         # Don't recurse into dataset bulk files; copy only dataset demonstration samples
         if "dataset" in root:
