@@ -20,9 +20,8 @@ __pycache__/
 
 # Local submission packages and ZIP archives
 *.zip
-TurmericSense_College_Submission_Under100MB.zip
-TurmericSense_Industry4.0_Final_Submission.zip
-TurmericSense_College_Submission/
+TurmericSense_College_Submission*/
+124AD0025_BHARGAVA_REDDY_KANDUKURI_TurmericSense/
 
 # Uploaded test files
 data/uploads/*
