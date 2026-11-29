@@ -1,0 +1,51 @@
+# Virtual environments
+.venv
+.venv*
+venv
+ENV
+
+# Python cache and temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pytest_cache/
+.DS_Store
+
+# IDE and Editor configs
+.idea/
+.vscode/
+.agents/
+.claude/
+.keras/
+
+# Local submission packages and ZIP archives
+*.zip
+TurmericSense_College_Submission_Under100MB.zip
+TurmericSense_Industry4.0_Final_Submission.zip
+TurmericSense_College_Submission/
+
+# Uploaded test files
+data/uploads/*
+!data/uploads/.gitkeep
+
+# Dataset: ignore bulk training images (248 MB) while retaining demonstration samples (00001-00007)
+dataset/*
+!dataset/Dry Leaf/
+dataset/Dry Leaf/*
+!dataset/Dry Leaf/Dry Leaf0000[1-7].JPG
+
+!dataset/Healthy Leaf/
+dataset/Healthy Leaf/*
+!dataset/Healthy Leaf/Healthy Leaf0000[1-7].JPG
+
+!dataset/Leaf Blotch/
+dataset/Leaf Blotch/*
+!dataset/Leaf Blotch/Leaf Blotch0000[1-7].JPG
+
+!dataset/Rhizome Disease Root/
+dataset/Rhizome Disease Root/*
+!dataset/Rhizome Disease Root/Rhizome Disease Root0000[1-7].JPG
+
+!dataset/Rhizome Healthy Root/
+dataset/Rhizome Healthy Root/*
+!dataset/Rhizome Healthy Root/Rhizome Healthy Root0000[1-7].JPG

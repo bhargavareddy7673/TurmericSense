@@ -1,0 +1,49 @@
+{
+  "total_original_files": 1063,
+  "excluded_duplicates": [
+    {
+      "excluded_file": "Rhizome Disease Root00089.JPG",
+      "excluded_path": "/Users/bhargavareddykandukuri/Downloads/TurmericSense/dataset/Rhizome Disease Root/Rhizome Disease Root00089.JPG",
+      "duplicate_of_file": "Rhizome Disease Root00088.JPG",
+      "duplicate_of_path": "/Users/bhargavareddykandukuri/Downloads/TurmericSense/dataset/Rhizome Disease Root/Rhizome Disease Root00088.JPG",
+      "class_name": "Rhizome Disease Root",
+      "sha256": "40322b09d630b784e7a3a93a4293fd6e9c7fbd0b27969fabd6a4b5055f947cc6"
+    }
+  ],
+  "clean_total_samples": 1062,
+  "train_samples": 742,
+  "val_samples": 160,
+  "test_samples": 160,
+  "class_distribution": {
+    "Dry Leaf": {
+      "train": 142,
+      "val": 30,
+      "test": 31,
+      "total": 203
+    },
+    "Healthy Leaf": {
+      "train": 137,
+      "val": 30,
+      "test": 30,
+      "total": 197
+    },
+    "Leaf Blotch": {
+      "train": 139,
+      "val": 30,
+      "test": 30,
+      "total": 199
+    },
+    "Rhizome Disease Root": {
+      "train": 127,
+      "val": 27,
+      "test": 27,
+      "total": 181
+    },
+    "Rhizome Healthy Root": {
+      "train": 197,
+      "val": 43,
+      "test": 42,
+      "total": 282
+    }
+  }
+}

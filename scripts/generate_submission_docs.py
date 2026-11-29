@@ -176,12 +176,12 @@ def build_project_report(output_paths):
         meta_data = [
             [
                 Paragraph("<b>Course:</b> Industry 4.0 Capstone Major Project", cs["cell"]),
-                Paragraph("<b>Student:</b> Bhargava Reddy Kandukuri", cs["cell"]),
-                Paragraph("<b>Department:</b> Computer Science & Engineering", cs["cell"]),
-                Paragraph("<b>Date:</b> Academic Year 2026", cs["cell"])
+                Paragraph("<b>Student:</b> BHARGAVA REDDY KANDUKURI", cs["cell"]),
+                Paragraph("<b>Roll No:</b> 124AD0025", cs["cell"]),
+                Paragraph("<b>Branch:</b> AI &amp; DS", cs["cell"])
             ]
         ]
-        t_meta = Table(meta_data, colWidths=[135, 135, 170, 100])
+        t_meta = Table(meta_data, colWidths=[140, 160, 110, 130])
         t_meta.setStyle(TableStyle([
             ('BACKGROUND', (0, 0), (-1, -1), cs["accent"]),
             ('BOX', (0, 0), (-1, -1), 0.5, cs["box_border"]),
@@ -409,8 +409,8 @@ def build_project_report(output_paths):
         # Formal Academic Sign-off
         sig_data = [
             [
-                Paragraph("<b>Submitted by Student Researcher:</b><br/><br/>Bhargava Reddy Kandukuri<br/>B.Tech Capstone Project<br/>___________________________", cs["cell"]),
-                Paragraph("<b>Faculty Project Evaluator:</b><br/><br/>Department of Computer Science & Engineering<br/>Industry 4.0 Evaluation Committee<br/>___________________________", cs["cell"])
+                Paragraph("<b>Submitted by Student Researcher:</b><br/><br/><b>BHARGAVA REDDY KANDUKURI</b><br/>Roll No: 124AD0025<br/>Branch: Artificial Intelligence & Data Science (AI & DS)<br/>B.Tech Capstone Project<br/>___________________________", cs["cell"]),
+                Paragraph("<b>Faculty Project Evaluator:</b><br/><br/>Department of Artificial Intelligence & Data Science<br/>Industry 4.0 Evaluation Committee<br/><br/>___________________________", cs["cell"])
             ]
         ]
         t_sig = Table(sig_data, colWidths=[270, 270])
@@ -446,8 +446,9 @@ def build_project_links_pdf(output_paths):
         student_info = [
             [Paragraph("<b>Project Title:</b>", cs["cell_bold"]), Paragraph("TurmericSense: AI-Based Turmeric Crop Health & Industry 4.0 Field Monitoring", cs["cell"])],
             [Paragraph("<b>Course:</b>", cs["cell_bold"]), Paragraph("Industry 4.0 — B.Tech Capstone Major Project", cs["cell"])],
-            [Paragraph("<b>Student Researcher:</b>", cs["cell_bold"]), Paragraph("Bhargava Reddy Kandukuri", cs["cell"])],
-            [Paragraph("<b>Department:</b>", cs["cell_bold"]), Paragraph("Department of Computer Science & Engineering", cs["cell"])],
+            [Paragraph("<b>Student Name:</b>", cs["cell_bold"]), Paragraph("<b>BHARGAVA REDDY KANDUKURI</b>", cs["cell_bold"])],
+            [Paragraph("<b>Roll Number:</b>", cs["cell_bold"]), Paragraph("<b>124AD0025</b>", cs["cell_bold"])],
+            [Paragraph("<b>Branch / Dept:</b>", cs["cell_bold"]), Paragraph("<b>Artificial Intelligence & Data Science (AI & DS)</b>", cs["cell_bold"])],
             [Paragraph("<b>Project Scope:</b>", cs["cell_bold"]), Paragraph("Cyber-Physical System integrating MobileNetV2 (97.50% test acc), IoT telemetry, closed-loop irrigation, Digital Twin, & HITL governance", cs["cell"])]
         ]
         t_info = Table(student_info, colWidths=[120, 420])
@@ -554,7 +555,7 @@ def build_project_links_pdf(output_paths):
 
         # Sign-off line
         story.append(HRFlowable(width="100%", thickness=0.5, color=cs["muted"], spaceAfter=6))
-        story.append(Paragraph("<b>Student Researcher:</b> Bhargava Reddy Kandukuri &nbsp;|&nbsp; <b>Evaluation Committee:</b> Department of Computer Science & Engineering", cs["cell"]))
+        story.append(Paragraph("<b>Student Researcher:</b> BHARGAVA REDDY KANDUKURI (124AD0025) &nbsp;|&nbsp; <b>Branch:</b> AI &amp; DS &nbsp;|&nbsp; <b>Evaluation Committee:</b> Department of AI &amp; DS", cs["cell"]))
 
         doc.build(story)
         print(f"Generated {pdf_path} ({os.path.getsize(pdf_path)} bytes)")
@@ -684,7 +685,7 @@ def build_test_results_pdf(output_paths):
             cs["body"]
         ))
         story.append(Spacer(1, 8))
-        story.append(Paragraph("<b>Verified by Student Researcher:</b> Bhargava Reddy Kandukuri &nbsp;|&nbsp; <b>Date:</b> Academic Year 2026", cs["cell"]))
+        story.append(Paragraph("<b>Verified by Student Researcher:</b> BHARGAVA REDDY KANDUKURI &nbsp;|&nbsp; <b>Roll No:</b> 124AD0025 &nbsp;|&nbsp; <b>Branch:</b> AI &amp; DS &nbsp;|&nbsp; <b>Academic Year:</b> 2026", cs["cell"]))
 
         doc.build(story)
         print(f"Generated {pdf_path} ({os.path.getsize(pdf_path)} bytes)")

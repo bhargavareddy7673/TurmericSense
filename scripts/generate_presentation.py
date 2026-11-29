@@ -79,7 +79,7 @@ def create_deck():
         tf_foot.margin_left = Inches(0.8)
         tf_foot.margin_top = Inches(0.06)
         p_foot = tf_foot.paragraphs[0]
-        p_foot.text = "TurmericSense — AI-Based Turmeric Crop Health & Industry 4.0 Field Monitoring | Student: Bhargava Reddy Kandukuri"
+        p_foot.text = "TurmericSense — Industry 4.0 Capstone | BHARGAVA REDDY KANDUKURI (Roll No: 124AD0025) | Branch: AI & DS"
         p_foot.font.size = Pt(8.5)
         p_foot.font.color.rgb = MUTED_GRAY
 
@@ -162,14 +162,14 @@ def create_deck():
     tf_s.margin_left = Inches(0.3)
     tf_s.margin_top = Inches(0.2)
     ps1 = tf_s.paragraphs[0]
-    ps1.text = "Student Researcher: Bhargava Reddy Kandukuri"
+    ps1.text = "Student Researcher: BHARGAVA REDDY KANDUKURI (Roll No: 124AD0025)"
     ps1.font.size = Pt(13)
     ps1.font.bold = True
     ps1.font.color.rgb = WHITE
     ps1.space_after = Pt(4)
 
     ps2 = tf_s.add_paragraph()
-    ps2.text = "Degree: Bachelor of Technology (B.Tech) in Computer Science & Engineering | Course: Industry 4.0"
+    ps2.text = "Degree: Bachelor of Technology (B.Tech) | Branch: Artificial Intelligence & Data Science (AI & DS)"
     ps2.font.size = Pt(10.5)
     ps2.font.color.rgb = CARD_BORDER
     ps2.space_after = Pt(4)

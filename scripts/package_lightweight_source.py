@@ -77,9 +77,11 @@ HOW TO RUN THIS CODEBASE:
    Then run:
    streamlit run app.py
 
-Student Researcher: Bhargava Reddy Kandukuri
+Student Researcher: BHARGAVA REDDY KANDUKURI
+Roll Number: 124AD0025
+Branch: Artificial Intelligence & Data Science (AI & DS)
 Course: Industry 4.0 Capstone Major Project
-Department of Computer Science & Engineering
+Department: Department of Artificial Intelligence & Data Science
 ================================================================================
 """
 
