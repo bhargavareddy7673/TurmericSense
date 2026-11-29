@@ -1,5 +1,5 @@
 # TurmericSense — Faculty Evaluation & Demonstration Guide
-**Scripted Demonstration Walkthrough for B.Tech Viva & Capstone Assessment**
+**Scripted Demonstration Walkthrough for B.Tech Viva & Individual Project Assessment**
 
 ---
 

@@ -95,7 +95,7 @@ TurmericSense/
     ├── Installation_Guide.md           # Setup instructions (Mac/Win/Linux)
     ├── Industry4.0_Concepts.md         # Academic concepts & source mappings
     ├── Faculty_Demo_Guide.md           # Scripted viva walkthrough (10 scenarios)
-    ├── Viva_Questions_and_Answers.md   # Capstone examination Q&A
+    ├── Viva_Questions_and_Answers.md   # Individual project examination Q&A
     ├── Test_Results.md                 # Complete test execution audit
     └── PROJECT_PROGRESS.md             # Milestone completion log
 ```

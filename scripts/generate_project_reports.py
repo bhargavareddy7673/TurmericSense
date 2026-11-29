@@ -266,7 +266,7 @@ def build_pdf_report(filename="Project_Report.pdf"):
     # Formal Academic Sign-off
     sig_data = [
         [
-            Paragraph("<b>Submitted by Student Researcher:</b><br/><br/>Bhargava Reddy Kandukuri<br/>B.Tech Capstone Project<br/>___________________________", cell_text),
+            Paragraph("<b>Submitted by Student Researcher:</b><br/><br/><b>BHARGAVA REDDY KANDUKURI</b><br/>Roll No: 124AD0025<br/>Branch: Artificial Intelligence & Data Science (AI & DS)<br/>B.Tech Individual Project<br/>___________________________", cell_text),
             Paragraph("<b>Faculty Project Evaluator:</b><br/><br/>Department of Computer Science & Engineering<br/>Industry 4.0 Evaluation Committee<br/>___________________________", cell_text)
         ]
     ]

@@ -243,7 +243,7 @@ if unread_notifs:
         st.sidebar.caption(f"• **{n['title']}**: {n['message'][:65]}...")
 
 st.sidebar.markdown("---")
-st.sidebar.caption("B.Tech Industry 4.0 Capstone | Apple Silicon Optimized")
+st.sidebar.caption("B.Tech Industry 4.0 Individual Project | Apple Silicon Optimized")
 
 # =========================================================
 # PAGE 1: HOME DASHBOARD

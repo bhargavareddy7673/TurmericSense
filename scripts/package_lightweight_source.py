@@ -88,7 +88,7 @@ Student Researcher: BHARGAVA REDDY KANDUKURI
 Roll Number: 124AD0025
 Branch: Artificial Intelligence & Data Science (AI & DS)
 Institution: Indian Institute of Information Technology, Design and Manufacturing (IIITDM), Kurnool
-Course: Industry 4.0 Capstone Major Project
+Course: Industry 4.0 Individual Project
 Department: Department of Artificial Intelligence & Data Science
 ================================================================================
 """

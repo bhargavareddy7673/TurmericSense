@@ -1,5 +1,5 @@
 # TurmericSense — Industry 4.0 Concepts & Academic Mapping
-**Comprehensive Technical Alignment for B.Tech Industry 4.0 Capstone**
+**Comprehensive Technical Alignment for B.Tech Industry 4.0 Individual Project**
 
 ---
 

@@ -175,7 +175,7 @@ def build_project_report(output_paths):
         # Academic Metadata Banner
         meta_data = [
             [
-                Paragraph("<b>Course:</b> Industry 4.0 Capstone Major Project", cs["cell"]),
+                Paragraph("<b>Course:</b> Industry 4.0 Individual Project", cs["cell"]),
                 Paragraph("<b>Student:</b> BHARGAVA REDDY KANDUKURI", cs["cell"]),
                 Paragraph("<b>Roll No:</b> 124AD0025", cs["cell"]),
                 Paragraph("<b>Branch:</b> AI &amp; DS", cs["cell"])
@@ -205,7 +205,7 @@ def build_project_report(output_paths):
             "streaming calibrated temperature, humidity, and soil moisture via MQTT/JSON. A closed-loop feedback controller automatically activates drip irrigation pumps when moisture drops below 45% "
             "and halts when 70% target moisture is achieved, featuring dual-threshold hysteresis, water consumption accounting, high-moisture lockouts, and emergency stops. "
             "An interactive 12-page web dashboard was developed in Streamlit, featuring real-time 2D spatial layouts, 3D topographical microclimate visualizations, and automated PDF/CSV audits.<br/>"
-            "<i>Implementation Note: In accordance with academic capstone development guidelines, IoT sensor nodes, field actuators, and the agricultural Digital Twin are implemented as high-fidelity software simulations to rigorously validate Cyber-Physical feedback dynamics prior to physical hardware field deployment.</i>"
+            "<i>Implementation Note: In accordance with academic project development guidelines, IoT sensor nodes, field actuators, and the agricultural Digital Twin are implemented as high-fidelity software simulations to rigorously validate Cyber-Physical feedback dynamics prior to physical hardware field deployment.</i>"
         )
         story.append(Paragraph(abstract_text, cs["body"]))
         story.append(Spacer(1, 6))
@@ -409,7 +409,7 @@ def build_project_report(output_paths):
         # Formal Academic Sign-off
         sig_data = [
             [
-                Paragraph("<b>Submitted by Student Researcher:</b><br/><br/><b>BHARGAVA REDDY KANDUKURI</b><br/>Roll No: 124AD0025<br/>Branch: Artificial Intelligence & Data Science (AI & DS)<br/>B.Tech Capstone Project<br/>___________________________", cs["cell"]),
+                Paragraph("<b>Submitted by Student Researcher:</b><br/><br/><b>BHARGAVA REDDY KANDUKURI</b><br/>Roll No: 124AD0025<br/>Branch: Artificial Intelligence & Data Science (AI & DS)<br/>B.Tech Individual Project<br/>___________________________", cs["cell"]),
                 Paragraph("<b>Faculty Project Evaluator:</b><br/><br/>Department of Artificial Intelligence & Data Science, IIITDM Kurnool<br/>Industry 4.0 Evaluation Committee<br/><br/>___________________________", cs["cell"])
             ]
         ]
@@ -445,7 +445,7 @@ def build_project_links_pdf(output_paths):
         # Academic Identification Table
         student_info = [
             [Paragraph("<b>Project Title:</b>", cs["cell_bold"]), Paragraph("TurmericSense: AI-Based Turmeric Crop Health & Industry 4.0 Field Monitoring", cs["cell"])],
-            [Paragraph("<b>Course:</b>", cs["cell_bold"]), Paragraph("Industry 4.0 — B.Tech Capstone Major Project", cs["cell"])],
+            [Paragraph("<b>Course:</b>", cs["cell_bold"]), Paragraph("Industry 4.0 — B.Tech Individual Project", cs["cell"])],
             [Paragraph("<b>Student Name:</b>", cs["cell_bold"]), Paragraph("<b>BHARGAVA REDDY KANDUKURI</b>", cs["cell_bold"])],
             [Paragraph("<b>Roll Number:</b>", cs["cell_bold"]), Paragraph("<b>124AD0025</b>", cs["cell_bold"])],
             [Paragraph("<b>Branch / Dept:</b>", cs["cell_bold"]), Paragraph("<b>Artificial Intelligence & Data Science (AI & DS)</b>", cs["cell_bold"])],
@@ -547,7 +547,7 @@ def build_project_links_pdf(output_paths):
         story.append(Paragraph("IMPORTANT SUBMISSION NOTES & ACADEMIC DISCLOSURES", cs["h1"]))
         notes_text = (
             "&bull; <b>100 MB College Upload Limit Compliance:</b> The complete project archive is 276.09 MB because it contains the uncompressed 1,062 botanical training images (248 MB) and the trained MobileNetV2 neural network weights (28.3 MB). As permitted by course guidelines, this full archive is hosted on Google Drive, while a lightweight source code ZIP (&lt;5 MB) and documentation are uploaded directly to the college portal.<br/>"
-            "&bull; <b>Simulation-Based Cyber-Physical Architecture:</b> In accordance with academic capstone prototyping standards, IoT telemetry (3 ESP32 nodes), field actuation (drip irrigation pumps), and the agricultural Digital Twin are implemented as high-fidelity software simulations to validate closed-loop dynamics prior to physical deployment.<br/>"
+            "&bull; <b>Simulation-Based Cyber-Physical Architecture:</b> In accordance with academic project prototyping standards, IoT telemetry (3 ESP32 nodes), field actuation (drip irrigation pumps), and the agricultural Digital Twin are implemented as high-fidelity software simulations to validate closed-loop dynamics prior to physical deployment.<br/>"
             "&bull; <b>Academic Integrity:</b> All classification metrics (97.50% test accuracy), confusion matrices, and test execution results (32/32 tests passed) reflect verified executions."
         )
         story.append(Paragraph(notes_text, cs["body"]))

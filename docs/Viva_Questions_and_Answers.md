@@ -1,5 +1,5 @@
 # TurmericSense — Viva Questions & Comprehensive Answers
-**B.Tech Industry 4.0 / Smart Agriculture Capstone Examination**
+**B.Tech Industry 4.0 / Smart Agriculture Individual Project Examination**
 
 ---
 

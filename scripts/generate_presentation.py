@@ -39,7 +39,7 @@ def create_deck():
 
     blank_layout = prs.slide_layouts[6] # blank layout
 
-    def add_header(slide, title_text, category_text="TURMERICSENSE — INDUSTRY 4.0 CAPSTONE"):
+    def add_header(slide, title_text, category_text="TURMERICSENSE — INDUSTRY 4.0 INDIVIDUAL PROJECT"):
         # Header banner shape
         banner = slide.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(0), Inches(0), Inches(13.333), Inches(1.15))
         banner.fill.solid()
@@ -79,7 +79,7 @@ def create_deck():
         tf_foot.margin_left = Inches(0.8)
         tf_foot.margin_top = Inches(0.06)
         p_foot = tf_foot.paragraphs[0]
-        p_foot.text = "TurmericSense — Industry 4.0 Capstone | BHARGAVA REDDY KANDUKURI (Roll No: 124AD0025) | Branch: AI & DS | IIITDM Kurnool"
+        p_foot.text = "TurmericSense — Industry 4.0 Individual Project | BHARGAVA REDDY KANDUKURI (Roll No: 124AD0025) | Branch: AI & DS | IIITDM Kurnool"
         p_foot.font.size = Pt(8.5)
         p_foot.font.color.rgb = MUTED_GRAY
 
@@ -125,7 +125,7 @@ def create_deck():
     tf1.word_wrap = True
 
     p0 = tf1.paragraphs[0]
-    p0.text = "INDUSTRY 4.0 B.TECH MAJOR CAPSTONE PROJECT"
+    p0.text = "INDUSTRY 4.0 B.TECH INDIVIDUAL PROJECT"
     p0.font.size = Pt(13)
     p0.font.bold = True
     p0.font.color.rgb = GOLD
@@ -974,7 +974,7 @@ def create_deck():
     # SLIDE 19: Conclusion & Summary
     # =========================================================================
     s19 = prs.slides.add_slide(blank_layout)
-    add_header(s19, "18. Conclusion & Capstone Project Summary")
+    add_header(s19, "18. Conclusion & Individual Project Summary")
 
     add_card(s19, Inches(0.8), Inches(1.4), Inches(11.733), Inches(5.5), "Key Project Accomplishments & Viva Takeaways", DARK_GREEN)
     tb_c = s19.shapes.add_textbox(Inches(1.0), Inches(2.0), Inches(11.3), Inches(4.7))
