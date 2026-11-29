@@ -945,14 +945,14 @@ def create_deck():
     tfres.word_wrap = True
 
     r_items = [
-        ("100 MB Institutional Portal Limitation Compliance:",
-         "The complete uncompressed project archive is 276.09 MB (289,502,606 bytes) due to the 1,062 uncompressed botanical images (248 MB) and full MobileNetV2 Keras weights (27 MB). Because the college portal enforces a strict 100 MB upload limit, the professor has officially permitted Google Drive / GitHub distribution for oversized files. A lightweight source code ZIP (<5 MB) and documentation are submitted to the portal."),
+        ("Live Web Application (Streamlit Community Cloud):",
+         "Public Website URL: https://turmericsense.streamlit.app\n(Open directly in any browser from laptop or phone without logging in or installing software)."),
+        ("GitHub Project Repository Link:",
+         "Repository URL: https://github.com/bhargavareddy7673/TurmericSense\n(Complete public version-controlled source tree, commit logs, issue tracker, and release tags)."),
         ("Complete Project Archive (Google Drive Download Link):",
          "[INSERT_YOUR_GOOGLE_DRIVE_DOWNLOAD_LINK_HERE]\n(Contains full dataset, models/best_mobilenetv2.keras, TFLite, SQLite database, tests, docs, and automated scripts)."),
-        ("GitHub Project Repository Link:",
-         "[INSERT_YOUR_GITHUB_REPOSITORY_LINK_IF_AVAILABLE]\n(Complete version-controlled source tree, commit logs, issue tracker, and release tags)."),
         ("College Portal Lightweight Submission Package:",
-         "TurmericSense_College_Submission_Under100MB.zip (~2 MB) uploaded directly to the college portal, containing full source code, tests, report PDFs, architecture specs, and presentation slides.")
+         "TurmericSense_College_Submission_Under100MB.zip (~3.3 MB) uploaded directly to the college portal, containing full source code, tests, report PDFs, architecture specs, and presentation slides.")
     ]
 
     for i, (rt, rd) in enumerate(r_items):

@@ -335,22 +335,27 @@ def build_project_report(output_paths):
                 Paragraph("<b>File Size / Artifact Name</b>", cs["cell_header"])
             ],
             [
+                Paragraph("<b>Live Streamlit Web Application</b>", cs["cell_bold"]),
+                Paragraph("<b>Public Deployment URL:</b><br/><code>https://turmericsense.streamlit.app</code><br/><i>(Live cloud dashboard accessible on any browser without login)</i>", cs["link_box"]),
+                Paragraph("<b>Online Cloud Host</b><br/>Streamlit Community Cloud", cs["cell"])
+            ],
+            [
+                Paragraph("<b>GitHub Project Repository</b>", cs["cell_bold"]),
+                Paragraph("<b>Repository URL:</b><br/><code>https://github.com/bhargavareddy7673/TurmericSense</code><br/><i>(Public repository containing complete code, tests, models, & configs)</i>", cs["link_box"]),
+                Paragraph("<b>36.1 MB pushed</b><br/>Branch: <code>main</code>", cs["cell"])
+            ],
+            [
                 Paragraph("<b>Complete Project Archive (Google Drive)</b>", cs["cell_bold"]),
                 Paragraph("<b>Download Link:</b><br/><code>[INSERT_YOUR_GOOGLE_DRIVE_DOWNLOAD_LINK_HERE]</code><br/><i>(Contains complete dataset, trained Keras models, SQLite database, tests, docs)</i>", cs["link_box"]),
                 Paragraph("<b>276.09 MB</b> (289,502,606 bytes)<br/><code>TurmericSense_Industry4.0_Final_Submission.zip</code>", cs["cell"])
             ],
             [
-                Paragraph("<b>GitHub Project Repository</b>", cs["cell_bold"]),
-                Paragraph("<b>Repository URL:</b><br/><code>[INSERT_YOUR_GITHUB_REPOSITORY_LINK_IF_AVAILABLE]</code><br/><i>(Version control repository for codebase, issues, and release tags)</i>", cs["link_box"]),
-                Paragraph("Full Git History<br/>Public / Institutional Repo", cs["cell"])
-            ],
-            [
                 Paragraph("<b>Lightweight College Portal ZIP</b>", cs["cell_bold"]),
                 Paragraph("<b>Portal Upload File:</b><br/>Contains complete Python source code, Streamlit UI, SQLite schema, automated test suite, manifests, and documentation.", cs["cell"]),
-                Paragraph("<b>&lt; 5 MB</b> (Well below 100 MB limit)<br/><code>TurmericSense_College_Submission_Under100MB.zip</code>", cs["cell"])
+                Paragraph("<b>3.28 MB</b> (Well below 100 MB limit)<br/><code>TurmericSense_College_Submission_Under100MB.zip</code>", cs["cell"])
             ]
         ]
-        t_cloud = Table(cloud_info, colWidths=[140, 260, 140])
+        t_cloud = Table(cloud_info, colWidths=[130, 280, 130])
         t_cloud.setStyle(TableStyle([
             ('BACKGROUND', (0, 0), (-1, 0), cs["primary"]),
             ('GRID', (0, 0), (-1, -1), 0.5, colors.HexColor("#bdbdbd")),
@@ -471,13 +476,33 @@ def build_project_links_pdf(output_paths):
         story.append(t_arch)
         story.append(Spacer(1, 10))
 
-        # Digital Access Links (Google Drive & GitHub)
+        # Digital Access Links (Google Drive & GitHub & Streamlit)
         story.append(Paragraph("DIGITAL ACCESS LINKS (PERMITTED CLOUD REPOSITORIES)", cs["h1"]))
         links_data = [
             [
                 Paragraph("<b>Platform</b>", cs["cell_header"]),
-                Paragraph("<b>Repository / Access Link (Clearly Marked Editable Placeholder)</b>", cs["cell_header"]),
-                Paragraph("<b>Contents</b>", cs["cell_header"])
+                Paragraph("<b>Repository / Access Link</b>", cs["cell_header"]),
+                Paragraph("<b>Contents & Instructions</b>", cs["cell_header"])
+            ],
+            [
+                Paragraph("<b>Live Public Web Dashboard (Streamlit Cloud)</b>", cs["cell_bold"]),
+                Paragraph(
+                    "<b>Live Website URL:</b><br/>"
+                    "<code>https://turmericsense.streamlit.app</code><br/>"
+                    "<i>(Direct access: no login, no installation required)</i>",
+                    cs["link_box"]
+                ),
+                Paragraph("Hosted live on Streamlit Community Cloud. Fully interactive 12-page CPS platform.", cs["cell"])
+            ],
+            [
+                Paragraph("<b>GitHub Project Repository</b>", cs["cell_bold"]),
+                Paragraph(
+                    "<b>GitHub Repository URL:</b><br/>"
+                    "<code>https://github.com/bhargavareddy7673/TurmericSense</code><br/>"
+                    "<i>(Public version-controlled repository)</i>",
+                    cs["link_box"]
+                ),
+                Paragraph("Version-controlled codebase, commit logs, test suite, and cloud deployment configs.", cs["cell"])
             ],
             [
                 Paragraph("<b>Google Drive (Complete Archive)</b>", cs["cell_bold"]),
@@ -488,19 +513,9 @@ def build_project_links_pdf(output_paths):
                     cs["link_box"]
                 ),
                 Paragraph("Full 276 MB project: 1,062 dataset images, full Keras weights, TFLite, SQLite DB, reports.", cs["cell"])
-            ],
-            [
-                Paragraph("<b>GitHub Repository</b>", cs["cell_bold"]),
-                Paragraph(
-                    "<b>GitHub Project Repository Link:</b><br/>"
-                    "<code>[INSERT_YOUR_GITHUB_REPOSITORY_LINK_IF_AVAILABLE]</code><br/>"
-                    "<i>(Example: https://github.com/YOUR_USERNAME/TurmericSense)</i>",
-                    cs["link_box"]
-                ),
-                Paragraph("Version-controlled codebase, issue tracker, commit logs, and release documentation.", cs["cell"])
             ]
         ]
-        t_links = Table(links_data, colWidths=[120, 280, 140])
+        t_links = Table(links_data, colWidths=[120, 270, 150])
         t_links.setStyle(TableStyle([
             ('BACKGROUND', (0, 0), (-1, 0), cs["primary"]),
             ('GRID', (0, 0), (-1, -1), 0.5, colors.HexColor("#bdbdbd")),
